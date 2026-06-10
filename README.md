@@ -4,9 +4,9 @@
 
 > Single SKU, single store, 1,080 days of history, 100 days forward. Decomposed into trend, weekly, yearly, and daily components with 95% uncertainty intervals.
 
-[**▶ View the live dashboard**](https://dwitibh.github.io/Pipeline-Forecast-Prophet-Time-Series-Forecasting/) · [Open the notebook](Pipeline_forcast.ipynb)
+[**▶ View the live dashboard**](https://dwitibh.github.io/Retail-Pipeline-Sales-Forecast-Time-Series-Forecasting/) · [Open the notebook](Pipeline_forcast.ipynb)
 
-![Executive Summary](screenshots/exec.png)
+![Executive Summary](screenshot/exec.png)
 
 ---
 
@@ -111,27 +111,27 @@ The repository ships a single file HTML dashboard ([`dashboard.html`](dashboard.
 ### 1. Executive Summary
 Headline KPIs and the forecast vs actual chart with the 95% confidence band.
 
-![Executive Summary](screenshots/exec.png)
+![Executive Summary](screenshot/exec.png)
 
 ### 2. Forecast Detail
 Last 200 observed days plus the 100 day forward forecast at daily resolution.
 
-![Forecast Detail](screenshots/detail.png)
+![Forecast Detail](screenshot/detail.png)
 
 ### 3. Seasonality Decomposition
 Trend, yearly, and weekly components in separate panels.
 
-![Seasonality](screenshots/season.png)
+![Seasonality](screenshot/season.png)
 
 ### 4. Model Performance
 MAPE, RMSE, MAE, residual scatter, and accuracy by 25 day horizon window.
 
-![Model Performance](screenshots/perf.png)
+![Model Performance](screenshot/perf.png)
 
 ### 5. Methodology and Caveats
 Why Prophet, what is modelled, what is not.
 
-![Methodology](screenshots/method.png)
+![Methodology](screenshot/method.png)
 
 All charts are inline SVG, no chart library dependency. CSS and JS inlined for clean GitHub Pages hosting.
 
@@ -140,12 +140,14 @@ All charts are inline SVG, no chart library dependency. CSS and JS inlined for c
 ## How to run
 
 ### View the dashboard
-Open [`dashboard.html`](dashboard.html) directly in any modern browser, or visit the [GitHub Pages site](https://dwitibh.github.io/Pipeline-Forecast-Prophet-Time-Series-Forecasting/).
+Visit **[dwitibh.github.io/Retail-Pipeline-Sales-Forecast-Time-Series-Forecasting](https://dwitibh.github.io/Retail-Pipeline-Sales-Forecast-Time-Series-Forecasting/)** to use the dashboard in your browser. No install required.
+
+To run it locally instead, click the green **Code** button on this repo, choose **Download ZIP**, unzip, and open `dashboard.html` by double clicking it. Clicking `dashboard.html` inside GitHub will only show you the source code, not the running dashboard.
 
 ### Reproduce the notebook
 ```bash
-git clone https://github.com/dwitibh/Pipeline-Forecast-Prophet-Time-Series-Forecasting.git
-cd Pipeline-Forecast-Prophet-Time-Series-Forecasting
+git clone https://github.com/dwitibh/Retail-Pipeline-Sales-Forecast-Time-Series-Forecasting.git
+cd Retail-Pipeline-Sales-Forecast-Time-Series-Forecasting
 pip install pandas prophet pystan matplotlib jupyter
 jupyter notebook Pipeline_forcast.ipynb
 ```
@@ -174,7 +176,7 @@ jupyter notebook Pipeline_forcast.ipynb
 ├── Pipeline_forcast.ipynb       # Main Jupyter notebook
 ├── dataset.csv                  # Raw daily sales data (1,080 rows)
 ├── dashboard.html               # Power BI style interactive dashboard
-├── screenshots/                 # Page captures used in this README
+├── screenshot/                 # Page captures used in this README
 │   ├── exec.png
 │   ├── detail.png
 │   ├── season.png
@@ -186,3 +188,4 @@ jupyter notebook Pipeline_forcast.ipynb
 ---
 
 *Built by [Dwiti Bhavsar](https://www.linkedin.com/in/dwiti-bhavsar-1b955b38) · Senior Data Analyst · [Portfolio](https://dwitibh.github.io/)*
+
